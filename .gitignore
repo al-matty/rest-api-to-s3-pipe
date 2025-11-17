@@ -12,6 +12,7 @@ docker-compose.yml
 .DS_Store
 logs/
 claude.md
+*.sql
 
 # Distribution / packaging
 .Python
